@@ -1,0 +1,152 @@
+/* Reset & basic */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:rgb(230, 230, 230);
+    color: grey;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+.header {
+    background: lightsteelblue;
+    color: #fff;
+    padding: 20px 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .brand {
+    font-size: 3.0em;
+    font-weight: bold;
+    font-family: Georgia;
+}
+
+.header nav a {
+    margin-left: 20px;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Grid produk */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card produk */
+.card {
+    background: #000000;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgb(206, 120, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1.1em;
+    margin: 10px 0 5px 0;
+}
+
+.card .price {
+    font-weight: bold;
+    color: darkgray;
+    margin-bottom: 10px;
+}
+
+/* Gambar produk */
+.thumb {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* gambar selalu pas */
+    display: block;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: lightsteelblue;
+    color: #c1c1c1;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: lightslategrey;
+}
+
+/* Tabel cart */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.cart-table th, .cart-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.total {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: lightsteelblue;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* Responsif */
+@media (max-width: 600px){
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .thumb {
+        height: 180px;
+    }
+}
